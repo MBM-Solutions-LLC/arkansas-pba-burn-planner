@@ -1,4 +1,4 @@
-const CACHE='pba-planner-v1.5.3';
+const CACHE='pba-planner-v1.5.4';
 const ROOT=new URL('./',self.location.href).href;
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS.map(a=>new Request(new URL(a,ROOT),{cache:'reload'})))).then(()=>self.skipWaiting()));});
